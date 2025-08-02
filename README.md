@@ -1,3 +1,4 @@
+
 # Handwritten Digit Recognition using a CNN
 
 This project is a simple implementation of a Convolutional Neural Network (CNN) to recognize handwritten digits from the MNIST dataset. The model is built with TensorFlow and Keras.
@@ -34,3 +35,6 @@ This project is a simple implementation of a Convolutional Neural Network (CNN) 
     ```bash
     python src/predict.py
     ```
+=======
+# hrc-project
+ 8d1072075692adae8ec3838801c5a30f75f05bc0
